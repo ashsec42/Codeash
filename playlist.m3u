@@ -775,16 +775,8 @@ https://premiumplug.fun/tee/playlist.php/0-9-pictures.m3u8
 
 # ------------=== ⛨ 𝔼𝕩𝕥𝕣𝕒 | SonyLiv ===---------------
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[ENG] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796549471~acl=/*~id=90072106503779195757111652144562~hmac=42bd41b7b4271726f899019862e6fa481b750f1c3b8566c94186ff0102c2b119
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[HIN] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796549471~acl=/*~id=90072106503779195757111652144562~hmac=42bd41b7b4271726f899019862e6fa481b750f1c3b8566c94186ff0102c2b119
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[TAM] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796549471~acl=/*~id=90072106503779195757111652144562~hmac=42bd41b7b4271726f899019862e6fa481b750f1c3b8566c94186ff0102c2b119
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[TEL] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796549471~acl=/*~id=90072106503779195757111652144562~hmac=42bd41b7b4271726f899019862e6fa481b750f1c3b8566c94186ff0102c2b119
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[KAN] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796549471~acl=/*~id=90072106503779195757111652144562~hmac=42bd41b7b4271726f899019862e6fa481b750f1c3b8566c94186ff0102c2b119
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[ENG] - Capital.com Australian Open - Day 4
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796568827~acl=/*~id=85764555256180821506139216388423~hmac=e1564e6698b092dab7d000a98701de854afd2d7abe5bc840c7cbbfbd55d4a6c9
 
 # ------------=== VT OTT | CIO ===---------------
 
