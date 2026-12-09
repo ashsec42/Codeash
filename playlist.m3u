@@ -773,11 +773,6 @@ https://premiumplug.fun/tee/playlist.php/0-9-tvpictureshd.m3u8
 #EXTVLCOPT:http-user-agent=com.graymatrix.did;Android TV;5.82.6(203230929);Android(10);Xiaomi(Redmi Note 8 Pro)
 https://premiumplug.fun/tee/playlist.php/0-9-pictures.m3u8
 
-# ------------=== ⛨ 𝔼𝕩𝕥𝕣𝕒 | SonyLiv ===---------------
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="⛨ 𝔼𝕩𝕥𝕣𝕒  | SonyLiv",[ENG] - Bayern Munich vs SK Slavia Praha
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796789244~acl=/*~id=68694846635629236286404437858575~hmac=d8c6c3ba822f2a2fa5e47aa602656e1d022afa2768201901b76912c3e4d7d431
-
 # ------------=== VT OTT | CIO ===---------------
 
 #EXTM3U
